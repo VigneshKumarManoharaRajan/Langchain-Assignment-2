@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "label": "Vague / Minimal",
+    "prompt": "Write something about dogs.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 3.0,
+        "speciality_details": 1.0,
+        "context": 1.0,
+        "output_format_constraints": 1.0,
+        "persona_defined": 0.0
+      },
+      "final_score": 1.2,
+      "explanation": "This prompt is extremely vague with no clear goal, no details about what aspect of dogs to cover, no context about purpose or audience, no specified output format, and no persona assigned. It gives the model almost no direction, leading to unpredictable results.",
+      "suggestions": [
+        "Specify the purpose and format: e.g., 'Write a 300-word informational blog post about the health benefits of owning a dog.'",
+        "Add audience context: e.g., '...for first-time pet owners considering adopting.'",
+        "Assign a persona: e.g., 'Act as a veterinarian writing for a general audience.'"
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "label": "Basic question",
+    "prompt": "Explain machine learning.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 5.0,
+        "speciality_details": 2.0,
+        "context": 1.0,
+        "output_format_constraints": 1.0,
+        "persona_defined": 0.0
+      },
+      "final_score": 1.8,
+      "explanation": "The topic is clear but the prompt lacks almost all other quality signals. There is no indication of who the explanation is for, what depth is expected, what format the answer should take, or what specific aspects of ML to cover. The model must make many assumptions.",
+      "suggestions": [
+        "Define the target audience and depth: e.g., '...to a high school student with no math background.'",
+        "Specify the format: e.g., 'Use bullet points and include 1–2 real-world examples.'",
+        "Assign a role: e.g., 'Act as a patient university professor.'"
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "label": "Moderate clarity, no persona",
+    "prompt": "Write a blog post about the benefits of remote work. It should be around 500 words and suitable for a general audience.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 7.0,
+        "speciality_details": 5.0,
+        "context": 4.0,
+        "output_format_constraints": 6.0,
+        "persona_defined": 0.0
+      },
+      "final_score": 4.4,
+      "explanation": "The prompt has a clear goal and specifies a word count and audience, which is a solid start. However, it lacks specifics about which benefits to focus on, who the target reader is beyond 'general', what tone is desired, and completely omits a persona for the AI.",
+      "suggestions": [
+        "Add a persona: e.g., 'Act as a productivity coach writing for a corporate HR newsletter.'",
+        "Narrow the scope: e.g., 'Focus on 3 specific benefits: flexibility, cost savings, and work-life balance.'",
+        "Specify tone and structure: e.g., 'Use a friendly, optimistic tone and include a short intro, 3 body sections with subheadings, and a closing call-to-action.'"
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "label": "Good context, missing persona & format",
+    "prompt": "I'm building a SaaS product for small businesses. Help me write an email to potential customers explaining our pricing tiers: Free ($0), Starter ($29/month), and Pro ($99/month). The audience is non-technical founders.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 8.0,
+        "speciality_details": 7.0,
+        "context": 8.0,
+        "output_format_constraints": 4.0,
+        "persona_defined": 2.0
+      },
+      "final_score": 5.8,
+      "explanation": "Strong context and relevant details are provided, including the product type, exact pricing tiers, and audience description. The main gaps are the lack of a persona for the AI and minimal output format guidance — no mention of email length, subject line, tone, or CTA.",
+      "suggestions": [
+        "Assign a persona: e.g., 'Act as an experienced SaaS copywriter specializing in conversion-focused email.'",
+        "Specify the format: e.g., 'Write a subject line + 150-word email body with a clear CTA at the end.'",
+        "Define the tone: e.g., 'Use a warm, conversational tone that avoids technical jargon.'"
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "label": "Strong on most criteria",
+    "prompt": "Act as a senior Python developer. Review the following Python function for performance issues and PEP 8 compliance. Provide feedback as a numbered list. For each issue, include: the line number, the problem, and a corrected code snippet. Assume the reader is an intermediate developer.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 9.0,
+        "speciality_details": 8.0,
+        "context": 7.0,
+        "output_format_constraints": 9.0,
+        "persona_defined": 9.0
+      },
+      "final_score": 8.4,
+      "explanation": "This is a well-constructed prompt with a clear persona, specific evaluation criteria, a defined output structure, and audience level. The only gap is that no actual function has been included, and there is no mention of the broader project context which could help tailor the review.",
+      "suggestions": [
+        "Include the actual Python function to review — the prompt is incomplete without it.",
+        "Add project context: e.g., 'This function is part of a data pipeline processing ~1M records/day.'",
+        "Clarify priority: e.g., 'Prioritise performance issues over style if there are conflicts.'"
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "label": "Near-perfect prompt",
+    "prompt": "You are an experienced UX writer with 10 years of experience at top tech companies. I am redesigning the onboarding flow for a B2B project management tool aimed at teams of 5–50 people in the tech industry. Write 5 microcopy variants for the empty-state screen that appears when a user creates their first project board. Each variant should be under 20 words, use an encouraging tone, and include a clear call-to-action. Format the output as a numbered list with a brief rationale after each variant.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 10.0,
+        "speciality_details": 9.0,
+        "context": 9.0,
+        "output_format_constraints": 10.0,
+        "persona_defined": 10.0
+      },
+      "final_score": 9.6,
+      "explanation": "An excellent prompt across all dimensions. It defines a precise persona, rich product context, a very specific task, clear constraints on word count and tone, and an explicit output format. There is very little left to interpretation, giving the model maximum guidance to produce targeted results.",
+      "suggestions": [
+        "Optionally specify the product name for even more brand-aligned copy.",
+        "Consider adding 1–2 example empty-state messages you like from other tools for stylistic reference.",
+        "You could mention whether the user has already completed onboarding tutorials or is completely new to gauge the appropriate encouragement level."
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "label": "Technical but missing context",
+    "prompt": "Write a SQL query to find the top 10 customers by total revenue, grouped by region, for the last 12 months.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 8.0,
+        "speciality_details": 6.0,
+        "context": 3.0,
+        "output_format_constraints": 4.0,
+        "persona_defined": 0.0
+      },
+      "final_score": 4.2,
+      "explanation": "The goal is clear and some detail exists, but there is no database schema provided, no mention of the SQL dialect (PostgreSQL, MySQL, BigQuery, etc.), no context about the data model, and no persona. The model must guess table and column names, making the output potentially unusable.",
+      "suggestions": [
+        "Provide the schema: e.g., 'Tables: orders(order_id, customer_id, region, amount, created_at), customers(customer_id, name).'",
+        "Specify the SQL dialect: e.g., 'Use PostgreSQL syntax.'",
+        "Add output preferences: e.g., 'Include a comment block explaining the query logic and flag any assumptions made.'"
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "label": "Creative with persona, vague output",
+    "prompt": "Act as a creative director at a branding agency. Come up with a brand name and slogan for a new eco-friendly coffee brand targeting millennials in urban areas.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 8.0,
+        "speciality_details": 6.0,
+        "context": 6.0,
+        "output_format_constraints": 3.0,
+        "persona_defined": 8.0
+      },
+      "final_score": 6.2,
+      "explanation": "Good use of persona and a reasonably specific audience. However, the output format is vague — should the model suggest one brand name or multiple? Should rationale be included? Are there tone or style constraints for the slogan? More specificity would dramatically improve results.",
+      "suggestions": [
+        "Specify the number of options: e.g., 'Generate 3 brand name options, each with a one-line rationale.'",
+        "Add brand tone guidance: e.g., 'The brand should feel premium but approachable, not preachy about sustainability.'",
+        "Define output structure: e.g., 'Format as: Brand Name | Slogan | Why it works (1 sentence).'"
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "label": "Educational, well-structured",
+    "prompt": "You are an expert data science tutor. Explain the difference between L1 and L2 regularization to a student who understands basic linear regression but is new to machine learning. Use an analogy, then follow up with the mathematical definition. Keep the explanation under 300 words and use plain English where possible.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 9.0,
+        "speciality_details": 8.0,
+        "context": 9.0,
+        "output_format_constraints": 9.0,
+        "persona_defined": 9.0
+      },
+      "final_score": 8.8,
+      "explanation": "A high-quality educational prompt with a clear persona, well-defined audience knowledge level, specific topic, structured output requirements (analogy then math), a word limit, and a language style constraint. Very little ambiguity remains for the model.",
+      "suggestions": [
+        "Add a use-case example request: e.g., 'Include one sentence on when you'd choose L1 over L2 in practice.'",
+        "Specify the math notation style: e.g., 'Write equations in plain text rather than LaTeX.'",
+        "Consider stating whether a visual or table comparing the two would be helpful at the end."
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "label": "Fully specified prompt",
+    "prompt": "Act as a seasoned product manager with experience launching mobile apps. I am preparing a PRD (Product Requirements Document) for a new feature: an AI-powered meeting summariser integrated into our Slack workspace. Our users are knowledge workers at mid-size companies (200–1000 employees). Write the 'Problem Statement' and 'Success Metrics' sections of the PRD. Use the following format:\n- Problem Statement: 2–3 paragraphs\n- Success Metrics: a table with columns 'Metric', 'Definition', and 'Target'\nTone: professional, concise, data-driven.",
+    "evaluation": {
+      "criteria_scores": {
+        "clarity": 10.0,
+        "speciality_details": 10.0,
+        "context": 9.0,
+        "output_format_constraints": 10.0,
+        "persona_defined": 10.0
+      },
+      "final_score": 9.8,
+      "explanation": "An outstanding prompt that exemplifies best practices across all five criteria. It specifies an expert persona, full product and audience context, exact sections to write, detailed format for each section, and a tone directive. The model has everything it needs to produce a publication-ready PRD excerpt.",
+      "suggestions": [
+        "Add current pain-point data if available: e.g., 'Our users report spending ~2 hours/week on meeting follow-ups.'",
+        "Specify the company stage or constraints: e.g., 'We are a Series B startup; prioritise metrics that are trackable within 90 days.'",
+        "Consider asking for a brief executive summary sentence at the top of each section."
+      ]
+    }
+  }
+]
